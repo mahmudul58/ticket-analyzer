@@ -53,7 +53,7 @@ Safety is enforced through a two-layer approach:
 
 ## MODELS
 
-- **Model Used**: gemini-1.5-flash
+- **Model Used**: gemini-2.5-flash
 - **Where it runs**: Google Cloud / Gemini API
 - **Why it was chosen**: Chosen for its fast inference speed (crucial for a <30s timeout requirement), strong reasoning capabilities with JSON structures, and high free tier limit (1,500 requests/day), making it ideal and stable for high-volume support triaging tasks during the hackathon.
 
