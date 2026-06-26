@@ -1,0 +1,28 @@
+# Environments
+.env
+venv/
+env/
+ENV/
+
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Database
+db.sqlite3
+db.sqlite3-journal
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

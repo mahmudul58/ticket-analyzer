@@ -1,0 +1,12 @@
+Django
+djangorestframework
+psycopg[binary]
+python-dotenv
+google-generativeai
+pydantic
+
+django-stubs
+djangorestframework-stubs
+django-cors-headers
+gunicorn
+whitenoise

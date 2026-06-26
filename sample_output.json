@@ -1,0 +1,17 @@
+{
+  "ticket_id": "TKT-001",
+  "relevant_transaction_id": "TXN-9101",
+  "evidence_verdict": "consistent",
+  "case_type": "wrong_transfer",
+  "severity": "high",
+  "department": "dispute_resolution",
+  "agent_summary": "Customer reported sending 5000 taka to an incorrect number today, which was confirmed by a completed transfer in their transaction history.",
+  "recommended_next_action": "Investigate the recipient of TXN-9101 and initiate the fund recovery process as per policy.",
+  "customer_reply": "We understand your concern regarding the transfer of 5000 taka to an incorrect number. We have noted your complaint and are initiating an investigation into the transaction. Any eligible amount will be returned through official channels after investigation.",
+  "human_review_required": true,
+  "confidence": 0.95,
+  "reason_codes": [
+    "wrong_recipient",
+    "completed_transfer"
+  ]
+}
