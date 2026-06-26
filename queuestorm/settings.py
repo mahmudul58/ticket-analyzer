@@ -92,7 +92,7 @@ DATABASES = {
     }
 }
 # Fallback to sqlite if no DB_NAME is provided in production but for this task we use postgres
-if not os.environ.get('DB_NAME') and DEBUG:
+if not os.environ.get('DB_NAME'):
     DATABASES['default'] = {
         'ENGINE': 'django.db.backends.sqlite3',
         'NAME': str(BASE_DIR / 'db.sqlite3'),
