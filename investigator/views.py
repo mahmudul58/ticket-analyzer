@@ -54,8 +54,8 @@ class InvestigatorViewSet(viewsets.ViewSet):
         
         genai.configure(api_key=gemini_api_key)
         
-        # Use gemini-2.5-flash for structured output to avoid 20-request daily limit of 3.5
-        model = genai.GenerativeModel('gemini-2.5-flash')
+        # Use gemini-1.5-flash for structured output to avoid 20-request daily limit of 3.5
+        model = genai.GenerativeModel('gemini-1.5-flash')
         
         prompt = f"""
 You are an expert AI Investigator and Support Copilot for a digital finance platform. Your job is to analyze a customer ticket alongside their recent transaction history and output a single, valid JSON object matching the requested schema exactly.
